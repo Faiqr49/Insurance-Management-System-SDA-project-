@@ -1,0 +1,28 @@
+# Executables
+*.exe
+
+# Object files
+*.o
+*.obj
+*.out
+
+# Build folders
+Debug/
+Release/
+build/
+
+# Logs
+*.log
+compile_log.txt
+
+# Code metrics
+.cccc/
+
+# Temporary files
+*.tmp
+
+# Visual Studio
+.vs/
+
+# Other
+python.new.txt
